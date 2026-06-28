@@ -1,2 +1,5 @@
-# student-course-management-java
-A Java OOP console app to manage university departments, students, and courses (theoretical &amp; practical) with search, listing, and credit-based sorting features.
+#java, oop, inheritance, console-app, university, student-management, course-management, cli
+A Java terminal application demonstrating OOP principles — inheritance, encapsulation, 
+and polymorphism. Manages university departments with students and courses (theoretical 
+& practical). Features include listing students by class level, sorting courses by credit, 
+cross-department search, and full department info display.
